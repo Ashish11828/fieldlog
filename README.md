@@ -14,7 +14,11 @@
 
 <br />
 
-<img src="app/src/main/res/drawable/img_empty_field_route.jpg" alt="FieldLog neighborhood shop route illustration" width="560" />
+### Product Demo
+
+<img src="docs/demo/fieldlog-demo.gif" alt="FieldLog offline-first workflow demo" width="760" />
+
+<sub>Watch or download the full 1280×720 30fps HD video: <a href="docs/demo/fieldlog-demo.mp4"><code>docs/demo/fieldlog-demo.mp4</code></a></sub>
 
 </div>
 
@@ -160,6 +164,8 @@ fieldlog/
 │   ├── ISSUE_TEMPLATE/             # Bug report & feature request forms
 │   ├── workflows/ci.yml            # GitHub Actions: tests, debug APK build, Lint
 │   └── pull_request_template.md
+├── docs/
+│   └── demo/                       # HD MP4 product demo video & README preview GIF
 ├── app/
 │   └── src/
 │       ├── main/
