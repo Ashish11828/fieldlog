@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose a new feature or improvement for FieldLog
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What field workflow or engineering need does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should this work from the user or architecture perspective?
+    validations:
+      required: true
+  - type: textarea
+    id: offline-considerations
+    attributes:
+      label: Offline & sync considerations
+      description: How should this behave when the device has no signal or restarts mid-operation?

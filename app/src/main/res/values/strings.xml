@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">FieldLog</string>
+
+    <!-- Header & Navigation -->
+    <string name="today_visits_subtitle">Today\'s route</string>
+    <string name="action_log_visit">Log Visit</string>
+    <string name="action_back">Back</string>
+    <string name="action_sync_now">Sync Now</string>
+    <string name="action_syncing">Syncing…</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_retry_failed">Retry Failed</string>
+    <string name="action_save_visit">Save Visit</string>
+    <string name="action_delete_visit">Delete Visit</string>
+    <string name="action_close">Close</string>
+
+    <!-- Signal & Network Status -->
+    <string name="signal_mode_label">Field Signal</string>
+    <string name="signal_online">Online</string>
+    <string name="signal_flaky">Flaky (50%)</string>
+    <string name="signal_offline">No Signal</string>
+    <string name="signal_device_offline">Device offline · Saved locally</string>
+    <string name="signal_saved_locally_banner">No signal — visits stay saved on your phone and sync automatically when signal returns.</string>
+    <string name="signal_flaky_banner">Spotty signal — failed uploads automatically retry with backoff.</string>
+    <string name="signal_online_all_synced">All today\'s visits synced</string>
+    <string name="signal_pending_summary">%1$d saved locally · %2$d waiting to sync</string>
+    <string name="signal_synced_summary">%1$d of %2$d synced today</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Queued</string>
+    <string name="filter_synced">Synced</string>
+    <string name="filter_failed">Failed</string>
+
+    <!-- Sync Status Badges -->
+    <string name="sync_status_pending">Queued locally</string>
+    <string name="sync_status_syncing">Syncing…</string>
+    <string name="sync_status_synced">Synced</string>
+    <string name="sync_status_failed">Sync failed</string>
+    <string name="sync_attempt_count">Attempt %1$d</string>
+    <string name="sync_synced_at">Synced %1$s</string>
+
+    <!-- Visit Outcomes -->
+    <string name="outcome_order_placed">Order Placed</string>
+    <string name="outcome_restock_needed">Restock Needed</string>
+    <string name="outcome_follow_up">Follow-Up</string>
+    <string name="outcome_owner_absent">Owner Absent</string>
+    <string name="outcome_shop_closed">Shop Closed</string>
+
+    <!-- Empty States -->
+    <string name="empty_visits_title">No visits logged today</string>
+    <string name="empty_visits_body">Every visit saves straight to your phone first—log shops confidently even with zero signal.</string>
+    <string name="empty_visits_cta">Log First Visit</string>
+    <string name="empty_filter_title">No visits in this view</string>
+    <string name="empty_filter_body">Try switching filters or logging another shop visit.</string>
+    <string name="cd_empty_route_illustration">Neighborhood corner shop and delivery route illustration</string>
+
+    <!-- Log Visit Form -->
+    <string name="log_visit_title">Log Shop Visit</string>
+    <string name="log_visit_local_trust">Saves to device immediately · Syncs when online</string>
+    <string name="field_shop_name_label">Shop Name</string>
+    <string name="field_shop_name_placeholder">e.g. Corner Mart, Asha Provisions</string>
+    <string name="error_shop_name_required">Enter a shop name to log this visit.</string>
+    <string name="field_outcome_label">Visit Outcome</string>
+    <string name="field_note_label">Field Note (Optional)</string>
+    <string name="field_note_placeholder">Stock levels, owner requests, next visit reminder…</string>
+    <string name="field_photo_label">Shop Front Photo (Optional)</string>
+    <string name="field_photo_hint">Stored locally on device and attached to the visit record.</string>
+    <string name="action_take_photo">Camera</string>
+    <string name="action_choose_photo">Gallery</string>
+    <string name="action_remove_photo">Remove photo</string>
+    <string name="cd_shop_front_photo">Shop front photo for %1$s</string>
+    <string name="cd_selected_shop_photo">Selected shop front photo</string>
+    <string name="photo_capture_error">Could not save photo. You can still log the visit without one.</string>
+
+    <!-- Visit Detail Sheet -->
+    <string name="detail_visit_time">Visited at</string>
+    <string name="detail_sync_state">Sync status</string>
+    <string name="detail_sync_attempts">Sync attempts</string>
+    <string name="detail_last_error">Last sync error</string>
+    <string name="detail_visit_id">Record ID</string>
+    <string name="detail_no_note">No note recorded for this visit.</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_saved_offline">Saved on phone · Queued for sync</string>
+    <string name="snackbar_saved_syncing">Saved on phone · Syncing now…</string>
+    <string name="snackbar_visit_deleted">Visit removed</string>
+</resources>

@@ -1,0 +1,34 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in FieldLog
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: Tell us what you observed...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the behavior (including Field Signal mode if relevant).
+      placeholder: |
+        1. Switch Field Signal to 'No Signal'
+        2. Log a visit...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Android API level / device or emulator / app version.
+      placeholder: e.g. Android 15 Emulator, v1.0.0
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output or screenshots
+      render: shell
